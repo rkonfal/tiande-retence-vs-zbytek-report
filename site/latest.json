@@ -1,32 +1,32 @@
 {
   "summary": {
-    "generatedAt": "2026-12-06T04:00:02.781664+01:00",
+    "generatedAt": "2026-12-06T06:04:20.446504+01:00",
     "days": 220,
     "latestDay": {
       "date": "2026-12-06",
-      "cz_retence_orders": 2,
-      "cz_retence_revenue_with_vat": 1796.0,
+      "cz_retence_orders": 5,
+      "cz_retence_revenue_with_vat": 7405.0,
       "cz_zbytek_orders": 0,
       "cz_zbytek_revenue_with_vat": 0.0,
       "sk_retence_orders": 0,
       "sk_retence_revenue_with_vat": 0.0,
       "sk_zbytek_orders": 0,
       "sk_zbytek_revenue_with_vat": 0.0,
-      "cz_total_orders": 2,
-      "cz_total_revenue_with_vat": 1796.0,
+      "cz_total_orders": 5,
+      "cz_total_revenue_with_vat": 7405.0,
       "sk_total_orders": 0,
       "sk_total_revenue_with_vat": 0.0,
-      "total_orders": 2,
-      "total_revenue_with_vat": 1796.0,
-      "total_revenue_without_stores_with_vat": 1796.0
+      "total_orders": 5,
+      "total_revenue_with_vat": 7405.0,
+      "total_revenue_without_stores_with_vat": 7405.0
     },
     "totals": {
-      "cz_retence_revenue_with_vat": 105383941.11,
+      "cz_retence_revenue_with_vat": 105389550.11,
       "cz_zbytek_revenue_with_vat": 3567938.2,
       "sk_retence_revenue_with_vat": 12837041.12,
       "sk_zbytek_revenue_with_vat": 466426.01,
-      "total_revenue_with_vat": 122255346.44,
-      "total_orders": 71079
+      "total_revenue_with_vat": 122260955.44,
+      "total_orders": 71082
     }
   },
   "rows": [
@@ -3974,21 +3974,21 @@
     },
     {
       "date": "2026-12-06",
-      "cz_retence_orders": 2,
-      "cz_retence_revenue_with_vat": 1796.0,
+      "cz_retence_orders": 5,
+      "cz_retence_revenue_with_vat": 7405.0,
       "cz_zbytek_orders": 0,
       "cz_zbytek_revenue_with_vat": 0.0,
       "sk_retence_orders": 0,
       "sk_retence_revenue_with_vat": 0.0,
       "sk_zbytek_orders": 0,
       "sk_zbytek_revenue_with_vat": 0.0,
-      "cz_total_orders": 2,
-      "cz_total_revenue_with_vat": 1796.0,
+      "cz_total_orders": 5,
+      "cz_total_revenue_with_vat": 7405.0,
       "sk_total_orders": 0,
       "sk_total_revenue_with_vat": 0.0,
-      "total_orders": 2,
-      "total_revenue_with_vat": 1796.0,
-      "total_revenue_without_stores_with_vat": 1796.0
+      "total_orders": 5,
+      "total_revenue_with_vat": 7405.0,
+      "total_revenue_without_stores_with_vat": 7405.0
     }
   ]
 }
