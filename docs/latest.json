@@ -1,32 +1,32 @@
 {
   "summary": {
-    "generatedAt": "2026-12-14T16:00:03.425527+01:00",
+    "generatedAt": "2026-12-14T18:00:03.490398+01:00",
     "days": 228,
     "latestDay": {
       "date": "2026-12-14",
-      "cz_retence_orders": 197,
-      "cz_retence_revenue_with_vat": 316106.0,
-      "cz_zbytek_orders": 14,
-      "cz_zbytek_revenue_with_vat": 18379.0,
-      "sk_retence_orders": 27,
-      "sk_retence_revenue_with_vat": 40992.25,
+      "cz_retence_orders": 232,
+      "cz_retence_revenue_with_vat": 389914.97,
+      "cz_zbytek_orders": 15,
+      "cz_zbytek_revenue_with_vat": 20083.0,
+      "sk_retence_orders": 32,
+      "sk_retence_revenue_with_vat": 51852.53,
       "sk_zbytek_orders": 0,
       "sk_zbytek_revenue_with_vat": 0.0,
-      "cz_total_orders": 211,
-      "cz_total_revenue_with_vat": 334485.0,
-      "sk_total_orders": 27,
-      "sk_total_revenue_with_vat": 40992.25,
-      "total_orders": 238,
-      "total_revenue_with_vat": 375477.25,
-      "total_revenue_without_stores_with_vat": 375477.25
+      "cz_total_orders": 247,
+      "cz_total_revenue_with_vat": 409997.97,
+      "sk_total_orders": 32,
+      "sk_total_revenue_with_vat": 51852.53,
+      "total_orders": 279,
+      "total_revenue_with_vat": 461850.5,
+      "total_revenue_without_stores_with_vat": 461850.5
     },
     "totals": {
-      "cz_retence_revenue_with_vat": 109417720.59,
-      "cz_zbytek_revenue_with_vat": 3749032.2,
-      "sk_retence_revenue_with_vat": 13338878.57,
+      "cz_retence_revenue_with_vat": 109489248.56,
+      "cz_zbytek_revenue_with_vat": 3750736.2,
+      "sk_retence_revenue_with_vat": 13349738.85,
       "sk_zbytek_revenue_with_vat": 481837.67,
-      "total_revenue_with_vat": 126987469.03,
-      "total_orders": 73974
+      "total_revenue_with_vat": 127071561.28,
+      "total_orders": 74013
     }
   },
   "rows": [
@@ -3992,21 +3992,21 @@
     },
     {
       "date": "2026-12-07",
-      "cz_retence_orders": 568,
-      "cz_retence_revenue_with_vat": 840938.14,
+      "cz_retence_orders": 566,
+      "cz_retence_revenue_with_vat": 838657.14,
       "cz_zbytek_orders": 22,
       "cz_zbytek_revenue_with_vat": 29121.0,
       "sk_retence_orders": 60,
       "sk_retence_revenue_with_vat": 121577.81999999999,
       "sk_zbytek_orders": 2,
       "sk_zbytek_revenue_with_vat": 2477.48,
-      "cz_total_orders": 590,
-      "cz_total_revenue_with_vat": 870059.14,
+      "cz_total_orders": 588,
+      "cz_total_revenue_with_vat": 867778.14,
       "sk_total_orders": 62,
       "sk_total_revenue_with_vat": 124055.29999999999,
-      "total_orders": 652,
-      "total_revenue_with_vat": 994114.44,
-      "total_revenue_without_stores_with_vat": 994114.44
+      "total_orders": 650,
+      "total_revenue_with_vat": 991833.44,
+      "total_revenue_without_stores_with_vat": 991833.44
     },
     {
       "date": "2026-12-08",
@@ -4118,21 +4118,21 @@
     },
     {
       "date": "2026-12-14",
-      "cz_retence_orders": 197,
-      "cz_retence_revenue_with_vat": 316106.0,
-      "cz_zbytek_orders": 14,
-      "cz_zbytek_revenue_with_vat": 18379.0,
-      "sk_retence_orders": 27,
-      "sk_retence_revenue_with_vat": 40992.25,
+      "cz_retence_orders": 232,
+      "cz_retence_revenue_with_vat": 389914.97,
+      "cz_zbytek_orders": 15,
+      "cz_zbytek_revenue_with_vat": 20083.0,
+      "sk_retence_orders": 32,
+      "sk_retence_revenue_with_vat": 51852.53,
       "sk_zbytek_orders": 0,
       "sk_zbytek_revenue_with_vat": 0.0,
-      "cz_total_orders": 211,
-      "cz_total_revenue_with_vat": 334485.0,
-      "sk_total_orders": 27,
-      "sk_total_revenue_with_vat": 40992.25,
-      "total_orders": 238,
-      "total_revenue_with_vat": 375477.25,
-      "total_revenue_without_stores_with_vat": 375477.25
+      "cz_total_orders": 247,
+      "cz_total_revenue_with_vat": 409997.97,
+      "sk_total_orders": 32,
+      "sk_total_revenue_with_vat": 51852.53,
+      "total_orders": 279,
+      "total_revenue_with_vat": 461850.5,
+      "total_revenue_without_stores_with_vat": 461850.5
     }
   ]
 }
