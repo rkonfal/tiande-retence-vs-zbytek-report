@@ -1,32 +1,32 @@
 {
   "summary": {
-    "generatedAt": "2026-12-16T14:00:06.646816+01:00",
+    "generatedAt": "2026-12-16T16:00:06.105086+01:00",
     "days": 230,
     "latestDay": {
       "date": "2026-12-16",
-      "cz_retence_orders": 178,
-      "cz_retence_revenue_with_vat": 274797.0,
-      "cz_zbytek_orders": 10,
-      "cz_zbytek_revenue_with_vat": 10770.0,
-      "sk_retence_orders": 18,
-      "sk_retence_revenue_with_vat": 29811.560000000005,
+      "cz_retence_orders": 198,
+      "cz_retence_revenue_with_vat": 301102.0,
+      "cz_zbytek_orders": 13,
+      "cz_zbytek_revenue_with_vat": 15595.0,
+      "sk_retence_orders": 22,
+      "sk_retence_revenue_with_vat": 36878.58,
       "sk_zbytek_orders": 1,
       "sk_zbytek_revenue_with_vat": 1047.17,
-      "cz_total_orders": 188,
-      "cz_total_revenue_with_vat": 285567.0,
-      "sk_total_orders": 19,
-      "sk_total_revenue_with_vat": 30858.730000000003,
-      "total_orders": 207,
-      "total_revenue_with_vat": 316425.73,
-      "total_revenue_without_stores_with_vat": 316425.73
+      "cz_total_orders": 211,
+      "cz_total_revenue_with_vat": 316697.0,
+      "sk_total_orders": 23,
+      "sk_total_revenue_with_vat": 37925.75,
+      "total_orders": 234,
+      "total_revenue_with_vat": 354622.75,
+      "total_revenue_without_stores_with_vat": 354622.75
     },
     "totals": {
-      "cz_retence_revenue_with_vat": 110576590.0,
-      "cz_zbytek_revenue_with_vat": 3801039.0,
-      "sk_retence_revenue_with_vat": 13477265.66,
+      "cz_retence_revenue_with_vat": 110602895.0,
+      "cz_zbytek_revenue_with_vat": 3805864.0,
+      "sk_retence_revenue_with_vat": 13484332.68,
       "sk_zbytek_revenue_with_vat": 489916.41,
-      "total_revenue_with_vat": 128344811.07,
-      "total_orders": 74864
+      "total_revenue_with_vat": 128383008.09,
+      "total_orders": 74891
     }
   },
   "rows": [
@@ -4154,21 +4154,21 @@
     },
     {
       "date": "2026-12-16",
-      "cz_retence_orders": 178,
-      "cz_retence_revenue_with_vat": 274797.0,
-      "cz_zbytek_orders": 10,
-      "cz_zbytek_revenue_with_vat": 10770.0,
-      "sk_retence_orders": 18,
-      "sk_retence_revenue_with_vat": 29811.560000000005,
+      "cz_retence_orders": 198,
+      "cz_retence_revenue_with_vat": 301102.0,
+      "cz_zbytek_orders": 13,
+      "cz_zbytek_revenue_with_vat": 15595.0,
+      "sk_retence_orders": 22,
+      "sk_retence_revenue_with_vat": 36878.58,
       "sk_zbytek_orders": 1,
       "sk_zbytek_revenue_with_vat": 1047.17,
-      "cz_total_orders": 188,
-      "cz_total_revenue_with_vat": 285567.0,
-      "sk_total_orders": 19,
-      "sk_total_revenue_with_vat": 30858.730000000003,
-      "total_orders": 207,
-      "total_revenue_with_vat": 316425.73,
-      "total_revenue_without_stores_with_vat": 316425.73
+      "cz_total_orders": 211,
+      "cz_total_revenue_with_vat": 316697.0,
+      "sk_total_orders": 23,
+      "sk_total_revenue_with_vat": 37925.75,
+      "total_orders": 234,
+      "total_revenue_with_vat": 354622.75,
+      "total_revenue_without_stores_with_vat": 354622.75
     }
   ]
 }
